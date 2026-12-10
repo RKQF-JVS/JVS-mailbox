@@ -58,14 +58,16 @@
 #### 使用与授权
 在合规备案情况下，支持自用与商用，商用可提供100%源代码。使用或者商用请联系
 
-![谭京](https://github.com/user-attachments/assets/4be3992b-075d-4b48-b510-467919f70c0d)
+<img width="156" height="222" alt="微信图片_20261210092711_125_98" src="https://github.com/user-attachments/assets/b8bbef8a-709b-4adf-a37a-20a85277a849" />
+
 
 
 禁止行为（为了保障产品走得更远）：
 在未获得我方认可分发代码的情况下，禁止以任何形式进行代码分发（包含但不限于代码拷贝、代码公开、代码开源、代码分享等行为）
 禁止在未备案的情况下，私自使用（包含自用与商用）
 #### 技术交流与商务支持：
-<img width="214" height="376" alt="微信图片_20261117172047_92_98" src="https://github.com/user-attachments/assets/fa1b4208-4145-4398-b958-b95a83394072" />
+
+<img width="212" height="340" alt="微信图片_20261208090729_112_98" src="https://github.com/user-attachments/assets/f3e128c4-5d94-455a-b5ca-1382d17907f6" />
 
 
 
